@@ -1,0 +1,207 @@
+
+/* 
+//Texts//
+.bungee-hairline-regular {
+  font-family: "Bungee Hairline", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+//Titles//
+.luckiest-guy-regular {
+  font-family: "Luckiest Guy", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+*/
+
+:root {
+    font-size: 16px;
+}
+
+/* colors */
+
+body {
+    --baseColor: rgb(79, 178, 245);
+    --borderColor: rgb(34, 116, 238);
+    --boxColors: rgb(2, 81, 105);
+    --accentColor: rgb(2, 10, 112);
+    --extraColor: rgb(0, 7, 63);
+
+    margin: 0;
+    background-color: #0f3248;
+    background-image: url(./assets/background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+* {
+    box-sizing: border-box;
+    color: white;
+    font-family: "Bungee Hairline", sans-serif;
+    text-shadow: 2px 2px 2px var(--extraColor);
+}
+
+/* menu titles */
+
+.followMenu h2 {
+    font-family: "Luckiest Guy", cursive;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+/* card titles */
+
+.boxBottom h3 {
+    font-family: "Luckiest Guy", cursive;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+/* title */
+
+.title h1 {
+    font-family: "Luckiest Guy", cursive;
+    font-size: 5rem;
+    text-align: center;
+    background-color: var(--baseColor);
+    margin: 0;
+    padding: 15px;
+    color: white;
+    text-shadow: 2px 2px 10px var(--accentColor);
+    letter-spacing: 4px;
+}
+
+
+/* following menu */
+
+.followMenu {
+    background-color: var(--accentColor);
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.followMenu h2 {
+    font-family: "Luckiest Guy", cursive;
+    font-size: 1.5rem;
+    padding: 10px;
+    margin: 0;
+}
+
+.followMenu ul {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+}
+
+.followMenu li {
+    flex: 1;
+    text-align: center;
+    padding: 12px;
+}
+
+.followMenu a {
+    text-decoration: none;
+    display: block;
+}
+
+.followMenu li:hover {
+    background-color: var(--baseColor);
+}
+
+
+/* picture boxes */
+
+.boxes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 300px);
+    gap: 20px;
+    padding: 30px;
+}
+
+.box {
+    background-color: var(--boxColors);
+    border: 2px solid var(--borderColor);
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    min-height: 300px;
+}
+
+
+/* top of boxes */
+
+.boxTop {
+    background-color: var(--accentColor);
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.boxTop img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* bottom of boxes */
+
+.boxBottom {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.boxBottom h3 {
+    font-family: "Luckiest Guy", cursive;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.boxBottom p {
+    font-size: 1rem;
+}
+
+
+/* extra credit */
+
+@media screen and (max-width: 720px) {
+
+    :root {
+        font-size: 12px;
+    }
+    .title h1 {
+        font-size: 4rem;
+    }
+    .followMenu {
+        flex-direction: column;
+    }
+    .followMenu ul {
+        width: 100%;
+    }
+    .followMenu li {
+        padding: 10px 2px;
+    }
+    .boxes {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        padding: 15px;
+    }
+    .box {
+        min-height: 100vh;
+    }
+}
