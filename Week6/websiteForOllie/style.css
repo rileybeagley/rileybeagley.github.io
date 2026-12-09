@@ -1,0 +1,722 @@
+
+/*
+.pt-serif-regular {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.pt-serif-bold {
+  font-family: "PT Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.pt-serif-regular-italic {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.pt-serif-bold-italic {
+  font-family: "PT Serif", serif;
+  font-weight: 700;
+  font-style: italic;
+}
+  .estonia-regular {
+  font-family: "Estonia", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+*/
+
+
+/*base settings*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: #ffffff;
+    font-family: 'PT Serif', serif;
+    line-height: 1.7;
+}
+
+section {
+    scroll-margin-top: 75px;
+}
+
+.section-padding {
+    padding: 100px 9%;
+}
+
+h1, h2, h3 {
+    font-family: 'Estonia', cursive;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+p {
+    color: #c7c7c7;
+    font-family: 'PT Serif', serif;
+    font-size: 16px;
+}
+
+
+/*tiny section titles*/
+
+.section-title {
+    font-family: 'Estonia', cursive;
+    font-size: clamp(48px, 6vw, 70px);
+    font-weight: normal;
+    text-align: center;
+    line-height: 1.2;
+    letter-spacing: 0;
+    margin-bottom: 35px;
+}
+
+.small-heading {
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #999;
+    margin-bottom: 15px;
+}
+
+
+/*following menu*/
+
+header {
+    height: 85px;
+    padding: 0 7%;
+    background: #050505;
+    border-bottom: 1px solid #292929;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo a {
+    font-family: 'Estonia', cursive;
+    font-size: 43px;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.menu-button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-button:hover {
+    color: #999;
+}
+
+
+/*menu pop-out*/
+
+#nav {
+    position: fixed;
+    top: 0;
+    left: -400px;
+
+    width: 330px;
+    height: 100vh;
+
+    padding: 110px 40px;
+
+    background: #111;
+    border-right: 1px solid #444;
+
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+
+    transition: left 0.4s ease;
+    z-index: 20;
+}
+
+#nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+#nav a:hover {
+    color: #999;
+    padding-left: 8px;
+}
+
+.close-button {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+
+    background: none;
+    border: none;
+    color: white;
+
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/*homepage*/
+
+.home-section {
+    min-height: 750px;
+    padding: 60px 8% 90px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    background: #080808;
+}
+
+.home-image {
+    width: 100%;
+    max-width: 1100px;
+    height: 430px;
+    overflow: hidden;
+    margin-bottom: 45px;
+    border: 1px solid #333;
+}
+
+.home-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.home-content {
+    max-width: 850px;
+}
+
+.home-section h1 {
+    font-family: 'Estonia', cursive;
+    font-size: clamp(48px, 7vw, 82px);
+    font-weight: normal;
+    line-height: 1.1;
+    letter-spacing: 0;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    margin-bottom: 25px;
+}
+
+
+/*buttons*/
+
+.main-button {
+    display: inline-block;
+
+    padding: 14px 30px;
+
+    background: white;
+    color: black;
+
+    border: 1px solid white;
+
+    font-family: 'PT Serif', serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.main-button:hover {
+    background: transparent;
+    color: white;
+}
+
+
+/*about the designer*/
+
+.about {
+    background: #111;
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-image {
+    width: 48%;
+    height: 480px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border: 1px solid #444;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-subtitle {
+    font-family: 'Estonia', cursive;
+    font-size: 42px;
+    font-weight: normal;
+    text-align: center;
+    letter-spacing: 0;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    margin-bottom: 22px;
+}
+
+.about-text .main-button {
+    display: table;
+    margin: 25px auto 0;
+}
+
+.fun-facts {
+    text-align: left;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    list-style-image: url(./assets/logo.svg);
+    transition: transform 0.2s ease-in-out;
+}
+
+.fun-facts:hover {
+    transform: translateY(-2px);
+    box-shadow: 2px 2px rgba(0, 0, 0, 0.3);
+}
+
+/*biography*/
+
+.biography-popup {
+    display: none;
+
+    position: fixed;
+    inset: 0;
+
+    z-index: 30;
+
+    background: rgba(0, 0, 0, 0.9);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.biography-popup-content {
+    position: relative;
+
+    width: 100%;
+    max-width: 650px;
+    max-height: 85vh;
+    overflow-y: auto;
+
+    background: #171717;
+    border: 1px solid #555;
+
+    padding: 55px;
+}
+
+.biography-popup-content .section-title {
+    font-size: 48px;
+    margin-top: 20px;
+}
+
+.biography-popup-content p {
+    margin-bottom: 20px;
+}
+
+.biography-popup-close {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+
+    background: none;
+    border: none;
+    color: white;
+
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.note {
+    color: #999;
+    font-style: italic;
+}
+
+
+/*the collection*/
+
+.collection {
+    background: #080808;
+    text-align: center;
+}
+
+.section-description {
+    margin-bottom: 55px;
+}
+
+.product-grid {
+    max-width: 1300px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px 22px;
+}
+
+.product-card {
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+}
+
+.product-image {
+    width: 100%;
+    height: 330px;
+    overflow: hidden;
+    background: #171717;
+    margin-bottom: 18px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.07);
+}
+
+.product-card h3 {
+    font-family: 'PT Serif', serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.product-card p {
+    font-size: 13px;
+}
+
+
+
+/*creative process section*/
+
+.process-image:hover {
+    box-shadow: 10px 10px black;
+    transform: translate(-10px, -10px);
+}
+
+.process {
+    background-color: #1a1a1a;
+    padding: 80px 8%;
+}
+
+.process-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    max-width: 1200px;
+    margin: 40px auto 0;
+}
+
+.process-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.process-text {
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+.process-text h3 {
+    font-family: 'Estonia', cursive;
+    font-size: 38px;
+    font-weight: normal;
+    letter-spacing: 0;
+    margin-bottom: 20px;
+}
+
+.process-text p {
+    margin-bottom: 18px;
+}
+
+
+/*faq*/
+
+.faq {
+    background: #080808;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: auto;
+}
+
+.faq-question {
+    width: 100%;
+
+    padding: 23px;
+
+    background: #171717;
+    color: white;
+
+    border: none;
+    border-bottom: 1px solid #444;
+
+    font-family: 'PT Serif', serif;
+    font-size: 15px;
+
+    text-align: left;
+
+    display: flex;
+    justify-content: space-between;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.faq-question:hover {
+    background: #292929;
+}
+
+.faq-answer {
+    display: none;
+
+    padding: 25px;
+
+    background: #111;
+    color: #ccc;
+
+    font-size: 14px;
+}
+
+
+/*contact*/
+
+.contact {
+    background: #111;
+    text-align: center;
+}
+
+.contact > p {
+    margin-bottom: 20px;
+}
+
+#newsletterForm {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 35px;
+}
+
+#email {
+    width: 320px;
+    padding: 14px;
+
+    background: #080808;
+    border: 1px solid #555;
+
+    color: white;
+    font-family: 'PT Serif', serif;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+#email:focus {
+    border: 2px solid white;
+    background: #222;
+}
+
+#message {
+    margin-top: 20px;
+    color: white;
+}
+
+
+/*footer*/
+
+footer {
+    padding: 50px 20px;
+
+    background: #050505;
+    border-top: 1px solid #333;
+
+    text-align: center;
+}
+
+footer h3 {
+    font-family: 'Estonia', cursive;
+    font-size: 45px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 12px;
+    margin: 8px;
+}
+
+
+/*responsiveness*/
+
+@media (max-width: 1000px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-container {
+        gap: 35px;
+    }
+
+    .process-content {
+        gap: 25px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .section-padding {
+        padding: 70px 7%;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-image {
+        width: 100%;
+        height: 380px;
+    }
+
+    .home-section {
+        min-height: auto;
+    }
+
+    .home-image {
+        height: 350px;
+    }
+
+    .home-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+        background-color: #080808;
+    }
+
+    .home-section h1 {
+        font-size: 55px;
+    }
+
+    .section-title {
+        font-size: clamp(44px, 9vw, 58px);
+    }
+
+    .process-content {
+        grid-template-columns: 1fr;
+    }
+
+    .process-image img {
+        height: 350px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 12px;
+    }
+
+    .product-image {
+        height: 250px;
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .logo a {
+        font-size: 34px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 350px;
+    }
+
+    #newsletterForm {
+        flex-direction: column;
+    }
+
+    #email {
+        width: 100%;
+    }
+
+    .biography-popup-content {
+        padding: 40px 22px;
+    }
+
+    .biography-popup-content .section-title {
+        font-size: 40px;
+    }
+
+}
