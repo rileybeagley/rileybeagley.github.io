@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Weather Forecast</title>
+    <link href="./style.css" rel="stylesheet" />
+    <script type="module" src="./script.js"></script>
+</head>
+
+<body>
+    <div class="content">
+        <h1>Weekly Weather Forecast</h1>
+        <p class="subtitle">Weather information based on your current location.</p>
+        <div class="card">
+            <h2 id="locationName">Finding your location... Please wait</h2>
+            <p id="coordinates"></p>
+            <div class="currentWeather">
+                <span id="weatherCodeNow"></span>
+                <h1 id="weatherNow"></h1>
+                <p>Current Temperature</p>
+            </div>
+            <h3>Weekly Forecast</h3>
+            <div id="highlow" class="forecast">
+            </div>
+        </div>
+        <p id="message">Please allow location access to see your weather.</p>
+        <button id="refresh">Refresh Location</button>
+    </div>
+</body>
+
+</html>

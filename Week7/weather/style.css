@@ -1,0 +1,187 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: #845EC2;
+    background-image: linear-gradient(
+        to right top,
+        #835cc1,
+        #de6ca5,
+        #ff978e,
+        #ffcd97,
+        #faffc7
+    );
+    background-attachment: fixed;
+}
+
+.content {
+    width: 90%;
+    max-width: 1200px;
+    text-align: center;
+}
+
+h1, h2, h3, p {
+    color: #333;
+}
+
+.subtitle {
+    color: #444;
+    margin-bottom: 25px;
+}
+
+/*base container*/
+.card {
+    background-color: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(6px);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow:
+        0 4px 8px 0 rgba(255, 76, 219, 0.2),
+        0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+#locationName {
+    margin-top: 5px;
+    font-size: 26px;
+}
+
+#coordinates {
+    font-size: 13px;
+    color: #555;
+}
+
+/*current weather*/
+.currentWeather {
+    margin: 20px 0 30px;
+}
+
+.currentWeather span {
+    font-size: 55px;
+    display: block;
+}
+
+.currentWeather h1 {
+    font-size: 40px;
+    margin: 5px;
+}
+
+.currentWeather p {
+    margin-top: 0;
+}
+
+/*forecast*/
+.forecast {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 10px 4px 18px;
+    scroll-behavior: smooth;
+}
+
+/*weather cards*/
+.weatherCard {
+    flex: 0 0 145px;
+    background-color: white;
+    border-radius: 8px;
+    padding: 15px 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.weatherCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+.weatherCard h3 {
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+.weatherCard span {
+    font-size: 35px;
+    display: block;
+    margin: 15px 0;
+}
+
+/*temps*/
+.temperatures p {
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+#highlow {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 15px;
+    justify-content: center;
+    align-items: stretch;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/*sunrise n sunset*/
+.sunTimes {
+    border-top: 1px solid #ddd;
+    margin-top: 15px;
+    padding-top: 8px;
+}
+
+.sunTimes p {
+    font-size: 12px;
+    margin: 8px 0 3px;
+}
+
+.sunTimes strong {
+    font-size: 13px;
+    color: #555;
+}
+
+#message {
+    margin: 15px 0;
+    color: #333;
+}
+
+/*refresh button*/
+button {
+    background-color: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(6px);
+    padding: 12px 22px;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: white;
+}
+
+/*mobile responsiveness*/
+@media screen and (max-width: 600px) {
+    body {
+        padding: 15px;
+        align-items: flex-start;
+    }
+    .content {
+        width: 100%;
+    }
+    .card {
+        padding: 15px;
+    }
+    #locationName {
+        font-size: 21px;
+    }
+}
